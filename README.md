@@ -34,6 +34,10 @@ I have already made a couple of Macropads but they were all wired. There were a 
 
 ![Schematic](./Images/Schematic.png)
 
+## Battery Connection
+
+![Connection](https://github.com/user-attachments/assets/3e3deb4a-f1b4-49ab-bd1a-46b6f2c20854)
+
 ## PCB
 
 ![PCB](./Images/PCB.png)
